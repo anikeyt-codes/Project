@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Master</title>
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Optional: Google Fonts or Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet" />
+
+  <!-- Link to external JS -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>🎯 Quiz Master</h1>
+    </header>
+
+    <!-- Category Selection Section -->
+    <section id="quiz-controls">
+      <h2>Select Category</h2>
+      <select id="category">
+        <option value="tech">Technology</option>
+        <option value="sports">Sports</option>
+        <option value="history">History</option>
+        <option value="science">Science</option>
+        <option value="movies">Movies</option>
+        <option value="geo">Geography</option>
+      </select>
+      <button id="startBtn">Start Quiz</button>
+    </section>
+
+    <!-- Quiz Game Section -->
+    <div id="quiz-wrapper" class="hidden">
+      <section id="quiz-screen">
+        <div class="quiz-box">
+          <h2 id="question"></h2>
+          <ul id="options"></ul>
+          <div id="progress">
+            <span id="timer">15</span>s left
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Result Section -->
+    <section id="result-screen" class="hidden">
+      <div class="card">
+        <h2>🎉 Quiz Completed!</h2>
+        <p>Your Score: <span id="score"></span></p>
+        <button id="restartBtn">Play Again</button>
+      </div>
+    </section>
+  </div>
+   <!-- Link to external JS -->
+  <script src="app.js"></script>
+</body>
+</html>
